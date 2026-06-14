@@ -1,0 +1,6 @@
+{
+  "name": "EcoBandung Monitor",
+  "description": "Digital platform for monitoring climate change, air quality, and environmental analytics in the Greater Bandung Area (Bandung Raya).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
